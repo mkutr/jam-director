@@ -222,7 +222,6 @@ Clock rule: a node never follows raw incoming clock time. It sets tempo and beat
 
 ## Open decisions
 
-- Who builds it: you and Adam, or a paid developer from the FM-1 firmware scene.
 - Which jam happens first: a Live jam using v0.2 and v0.4, or the full room rules first.
 - Which audio interface the Live laptop uses, and how many inputs it has.
 - Whether the conductor FM-1 hosts a WiFi hotspot itself or the room uses a small travel router.
